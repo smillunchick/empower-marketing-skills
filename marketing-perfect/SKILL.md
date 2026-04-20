@@ -1,16 +1,7 @@
 ---
 name: marketing-perfect
-description: >
-  Use when a business has live campaigns and needs to execute, measure, and
-  refine with data discipline. Triggers on 'build our data mastery framework',
-  'review our marketing performance', 'set up our execution plan', 'design
-  our KPI review rhythm', 'phase three perfect', 'what metrics should we
-  track', 'close the loop on our marketing', 'analyze our campaign data',
-  'our tracking is a mess'.
-user-invokable: true
-tags: [marketing, data, optimization, analytics, phase-three]
-cluster: empower-marketing
-related: [empower-marketing, marketing-propel, marketing-prepare]
+description: "Use when a business has live campaigns and needs to execute, measure, and refine with data discipline using the Data Mastery Framework. Triggers on 'build our data mastery framework', 'review our marketing performance', 'set up our execution plan', 'design our KPI review rhythm', 'phase three perfect', 'what metrics should we track', 'close the loop on our marketing', 'analyze our campaign data', 'our tracking is a mess'."
+license: MIT
 ---
 
 # Marketing Perfect — Phase Three: Execute & Refine

@@ -1,16 +1,7 @@
 ---
 name: marketing-diagnose
-description: >
-  Use when a founder or business owner is stuck and needs to locate the
-  roadblock before doing marketing work. Triggers on 'I feel like I'm
-  the bottleneck', 'my team is disengaged', 'I keep overthinking everything',
-  'we're not growing as expected', 'our messaging is all over the place',
-  'we hit a plateau', 'audit our existing marketing', 'why isn't our
-  marketing working', 'marketing feels broken'.
-user-invokable: true
-tags: [marketing, diagnosis, self-audit, entrepreneurial-paradox]
-cluster: empower-marketing
-related: [empower-marketing, marketing-prepare]
+description: "Use when a founder or business owner is stuck and needs to locate the roadblock before doing marketing work (diagnoses whether the bottleneck is the founder, the foundation, or the execution). Triggers on 'I feel like I am the bottleneck', 'my team is disengaged', 'I keep overthinking everything', 'we are not growing as expected', 'our messaging is all over the place', 'we hit a plateau', 'audit our existing marketing', 'why isn t our marketing working', 'marketing feels broken'."
+license: MIT
 ---
 
 # Marketing Diagnose — Founder & Foundation Audit

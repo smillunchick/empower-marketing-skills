@@ -1,16 +1,7 @@
 ---
 name: marketing-prepare
-description: >
-  Use when a business needs to build (or audit) its marketing foundation:
-  company objectives, budget framework, 4Ws brand, and customer profile.
-  Triggers on 'we need to define our brand', 'audit our foundation',
-  'build our 4Ws', 'set our marketing objectives', 'figure out our budget
-  allocation', 'craft our ICP', 'develop our brand strategy framework',
-  'write our company charter', 'draft our quick pitch'.
-user-invokable: true
-tags: [marketing, brand, foundation, 4ws, budget, icp, phase-one]
-cluster: empower-marketing
-related: [empower-marketing, marketing-diagnose, marketing-propel]
+description: "Use when a business needs to build or audit its marketing foundation, covering company objectives, budget framework, 4Ws brand, and customer profile. Triggers on 'we need to define our brand', 'audit our foundation', 'build our 4Ws', 'set our marketing objectives', 'figure out our budget allocation', 'craft our ICP', 'develop our brand strategy framework', 'write our company charter', 'draft our quick pitch', 'phase one prepare'."
+license: MIT
 ---
 
 # Marketing Prepare — Phase One: Foundation

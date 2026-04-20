@@ -1,16 +1,7 @@
 ---
 name: marketing-propel
-description: >
-  Use when a business has its foundation and needs to compose its go-to-market
-  strategy: tool stack, tracking setup, and the Ten Key Points marketing plan.
-  Triggers on 'build our go-to-market plan', 'choose our marketing tool stack',
-  'select our CRM and tracking', 'write our marketing plan using the ten
-  key points', 'TAM SAM SOM for our market', 'compose our propel phase',
-  'put together our marketing strategy', 'phase two propel'.
-user-invokable: true
-tags: [marketing, go-to-market, tool-stack, ten-key-points, phase-two]
-cluster: empower-marketing
-related: [empower-marketing, marketing-prepare, marketing-perfect]
+description: "Use when a business has its foundation and needs to compose its go-to-market strategy (tool stack, tracking setup, and the Ten Key Points marketing plan). Triggers on 'build our go-to-market plan', 'choose our marketing tool stack', 'select our CRM and tracking', 'write our marketing plan using the ten key points', 'TAM SAM SOM for our market', 'compose our propel phase', 'put together our marketing strategy', 'phase two propel'."
+license: MIT
 ---
 
 # Marketing Propel — Phase Two: Strategy Composition

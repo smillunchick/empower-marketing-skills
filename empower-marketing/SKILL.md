@@ -1,16 +1,7 @@
 ---
 name: empower-marketing
-description: >
-  Use when an entrepreneur or founder asks for help with their marketing
-  strategy at the 30,000-foot level — not a single tactic but the whole
-  cycle. Triggers on 'help me think about our marketing', 'we need a
-  marketing plan', 'our marketing feels scattered', 'we keep throwing
-  money at marketing without results', 'walk me through the 3Ps',
-  'where should I start with marketing', 'audit our marketing foundation'.
-user-invokable: true
-tags: [marketing, strategy, empower-marketing, 3p-framework]
-cluster: empower-marketing
-related: [marketing-diagnose, marketing-prepare, marketing-propel, marketing-perfect]
+description: "Use when an entrepreneur or founder asks for help with their marketing strategy at the whole-cycle level (not a single tactic) using Sacha Awwa's 3P framework (Prepare, Propel, Perfect). Triggers on 'help me think about our marketing', 'we need a marketing plan', 'our marketing feels scattered', 'we keep throwing money at marketing without results', 'walk me through the 3Ps', 'where should I start with marketing', 'audit our marketing foundation'."
+license: MIT
 ---
 
 # Empower Your Marketing — Orchestrator (3P Cycle)

@@ -100,4 +100,4 @@ Every decision ties back to the 4Ws. Keep these visible throughout:
 
 ## Attribution
 
-Framework and content derived from *Empower Your Marketing* by Sacha Awwa (Indigo River Publishing, 2026). The 3P Framework, 4Ws, and all named patterns are Awwa's work; this skill operationalizes them for Claude Code.
+Framework and content derived from *Empower Your Marketing* by Sacha Awwa (Indigo River Publishing, 2026). The 3P Framework, 4Ws, and all named patterns are Awwa's work; this skill operationalizes them for Claude (Cowork and Code).
